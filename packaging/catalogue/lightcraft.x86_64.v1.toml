@@ -1,6 +1,6 @@
 id              = "lightcraft"
 version         = "0.21.1"
-revision        = 1
+revision        = 2
 summary         = "Photo library and non-destructive RAW developer"
 category        = "graphics/edit"
 license         = "MIT OR Apache-2.0"
@@ -48,8 +48,8 @@ id   = "asl.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-lightcraft"
-revision   = "v0.21.1-r1"
-archive    = "LightCraft-0.21.1-r1-source.zip"
+revision   = "v0.21.1-r2"
+archive    = "LightCraft-0.21.1-r2-source.zip"
 built_with = "x86_64 mainline ABIv1 (nightly 2026-11-24 SDK), GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

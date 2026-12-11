@@ -2,7 +2,7 @@
   "name": "LightCraft",
   "version": "0.21.1",
   "release": "0.21.1",
-  "revision": 1,
+  "revision": 2,
   "revision_programs": "rebuilt",
   "upstream_version": "0.21.1 (tag v0.21.1, 361e3bc0)",
   "drawer": "LightCraft",
@@ -11,7 +11,7 @@
     "GUI_RENDERER=AUTO"
   ],
   "icon_source": "work:assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png",
-  "source_archive": "LightCraft-0.21.1-r1-source.zip",
+  "source_archive": "LightCraft-0.21.1-r2-source.zip",
   "source_archive_exclude": [
     "AGENTS.md",
     "CLAUDE.md",

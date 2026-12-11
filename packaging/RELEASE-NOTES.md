@@ -1,4 +1,4 @@
-# LightCraft 0.21.1 for AROS, revision 1
+# LightCraft 0.21.1 for AROS, revision 2
 
 The AROS port of LightCraft 0.21.1, a photo library and raw developer. It keeps a catalogue of your photos, develops JPEG, PNG, TIFF, WebP, JPEG XL, PSD and camera raw files without changing the originals, and exports the results. It is built from the LightCraft 0.21.1 release (tag `v0.21.1`), for three AROS systems.
 
@@ -6,14 +6,24 @@ The AROS port of LightCraft 0.21.1, a photo library and raw developer. It keeps 
 
 | File | System |
 |---|---|
-| `LightCraft-0.21.1-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions (unchanged, from the 0.21.1 release) |
-| `LightCraft-0.21.1-r1-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-24 or later) |
-| `LightCraft-0.21.1-r1-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (mainline nightly 2026-11-24 or later) |
-| `LightCraft-0.21.1-r1-source.zip` | Port sources, patches, pinned inputs and build recipe |
+| `LightCraft-0.21.1-r2-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
+| `LightCraft-0.21.1-r2-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-24 or later) |
+| `LightCraft-0.21.1-r2-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (nightly 2026-11-24 or later) |
+| `LightCraft-0.21.1-r2-source.zip` | Port sources, patches, pinned inputs and build recipe |
 
 Each package runs only on the system it was built for. `SHA256SUMS` lists the checksums. The packages can also be installed with the AROS package manager: `apkg install lightcraft`.
 
-## What is new in revision 1
+## What is new in revision 2
+
+Fixed: on computers whose OpenGL driver takes textures smaller than 16384 pixels a side (8192 on many graphics cards), LightCraft stopped right after the start with "the window loop stopped after a panic" when the `GUI_RENDERER` ToolType was `AUTO` (the default) or `GPU`. This happened with hardware OpenGL, for example on an ABIv11 distribution on a real PC. LightCraft now asks the OpenGL driver for its limit. With `GUI_RENDERER=CPU` the program was not affected; that setting is no longer needed as a workaround.
+
+All three packages are rebuilt. The programs have no other changes. `LightCraft --version` prints `0.21.1-r2`.
+
+With the package manager: `apkg upgrade lightcraft`. Settings and data in `LightCraftData` are kept.
+
+Checked for this revision, in an emulator, on AROS One 1.3 (ABIv11), the mainline x86_64 nightly of 2026-12-08 and the Raspberry Pi nightly of 2026-12-07: an upgrade from the published package with the package manager, verification, a scripted session in the window ending with Save, and removal. The OpenGL path was started on Mesa's software renderer. Hardware OpenGL with a smaller texture limit, which this revision is for, was not available for testing; reports are welcome.
+
+## What was new in revision 1
 
 Revision 1 is a rebuild of the mainline x86_64 and Raspberry Pi packages for AROS nightly builds from 2026-11-24 on. The programs have no other changes. `LightCraft --version` prints `0.21.1-r1`.
 
