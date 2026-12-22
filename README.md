@@ -4,19 +4,19 @@ An AROS port of [LightCraft](https://github.com/storytold/lightcraft), a photo l
 
 ## Download and run
 
-[Download 0.21.1](https://github.com/tomaszstaniak/aros-lightcraft/releases/tag/v0.21.1) for one of these systems, or install `lightcraft` with arospkg:
+[Download 0.21.1 (revision 2)](https://github.com/tomaszstaniak/aros-lightcraft/releases/tag/v0.21.1-r2) for one of these systems, or install `lightcraft` with arospkg:
 
 | Package | System |
 |---|---|
-| `LightCraft-0.21.1-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
-| `LightCraft-0.21.1-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-06 or later) |
-| `LightCraft-0.21.1-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (mainline nightly 2026-11-06 or later) |
+| `LightCraft-0.21.1-r2-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
+| `LightCraft-0.21.1-r2-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-24 or later) |
+| `LightCraft-0.21.1-r2-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (nightly 2026-11-24 or later) |
 
 Each package runs only on the system it was built for and includes LightCraft and `lightcraft-cli`. Unpack the archive anywhere writable and double-click the LightCraft icon; from a Shell, run `LightCraft [file or drawer]`. The program takes the stack it needs itself. `ReadMe.txt` in the drawer describes installation, the command line, where the library is kept and the interface renderer.
 
 ## Known limitations
 
-Developing and exporting run on the processor. AI Denoise, AI masks and HEIC/HEIF import are not built in, and a library should be used by one LightCraft at a time. Changes of the whole window (scrolling, zooming) redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](docs/releases/v0.21.1.md) list the rest.
+Developing and exporting run on the processor. AI Denoise, AI masks and HEIC/HEIF import are not built in, and a library should be used by one LightCraft at a time. Changes of the whole window (scrolling, zooming) redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](packaging/RELEASE-NOTES.md) list the rest.
 
 ## Build from source
 
